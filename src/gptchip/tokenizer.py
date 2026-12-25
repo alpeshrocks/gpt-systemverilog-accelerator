@@ -1,6 +1,6 @@
 """Byte-level byte-pair-encoding tokenizer: encoding and decoding only.
 
-Copied from the sibling repository gpt-from-scratch-toolcalling (same author, MIT)
+Copied from the sibling repository pytorch-gpt-tool-calling (same author, MIT)
 without the training code, because the chip only needs to read existing vocabularies.
 
 The vocabulary is the 256 byte values, then one token per learned merge, then the

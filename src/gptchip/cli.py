@@ -31,7 +31,7 @@ from gptchip.textdata import read_stories, token_stream, windows
 from gptchip.tokenizer import BPETokenizer
 
 RESULTS = ROOT / "results"
-SIBLING = ROOT.parent / "gpt-from-scratch-toolcalling"
+SIBLING = ROOT.parent / "pytorch-gpt-tool-calling"
 TINY = ROOT / "weights" / "tiny.npz"
 LARGE = ROOT / "build" / "gpt3m4.npz"
 

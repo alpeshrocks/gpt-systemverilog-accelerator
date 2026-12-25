@@ -31,7 +31,7 @@ def pytest_collection_modifyitems(items: list[pytest.Item]) -> None:
         "yosys": "yosys",
         "sby": "sby",
     }
-    sibling = ROOT.parent / "gpt-from-scratch-toolcalling" / "runs" / "tiny" / "model.pt"
+    sibling = ROOT.parent / "pytorch-gpt-tool-calling" / "runs" / "tiny" / "model.pt"
     for item in items:
         marker = item.get_closest_marker("toolchain")
         if marker:

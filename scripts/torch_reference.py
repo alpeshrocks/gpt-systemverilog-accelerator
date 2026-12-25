@@ -2,8 +2,8 @@
 
 Run it with the sibling's Python, which has PyTorch installed:
 
-    PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../gpt-from-scratch-toolcalling/src \\
-        ../gpt-from-scratch-toolcalling/.venv/bin/python scripts/torch_reference.py
+    PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../pytorch-gpt-tool-calling/src \\
+        ../pytorch-gpt-tool-calling/.venv/bin/python scripts/torch_reference.py
 
 The model is random and very small, so the file stays small. It pins the float model of
 this repository to the original: RMSNorm, rotary embedding, attention, GELU and tying.
