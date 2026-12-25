@@ -1,0 +1,53 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 26.0
+ },
+ "tasks": [
+  {
+   "task": "mac_lane_fits32",
+   "claim": "a 32-bit accumulator cannot overflow in 1024 terms",
+   "verdict": "PASS",
+   "expected": "PASS",
+   "method": "successful proof by k-induction"
+  },
+  {
+   "task": "mac_lane_fits30",
+   "claim": "30 bits would be enough",
+   "verdict": "PASS",
+   "expected": "PASS",
+   "method": "successful proof by k-induction"
+  },
+  {
+   "task": "mac_lane_tight",
+   "claim": "one bit less does overflow (4 terms, expected counterexample)",
+   "verdict": "FAIL",
+   "expected": "FAIL",
+   "method": "bounded search",
+   "seconds_for_file": 1.4
+  },
+  {
+   "task": "stream_fifo_cover",
+   "claim": "a full FIFO delivering its last word is reachable",
+   "verdict": "PASS",
+   "expected": "PASS",
+   "method": "bounded search"
+  },
+  {
+   "task": "stream_fifo_prove",
+   "claim": "no word is lost, duplicated, changed or reordered",
+   "verdict": "PASS",
+   "expected": "PASS",
+   "method": "successful proof by k-induction",
+   "seconds_for_file": 0.5
+  },
+  {
+   "task": "requant",
+   "claim": "shift-then-round equals add-half-then-shift for every input",
+   "verdict": "PASS",
+   "expected": "PASS",
+   "method": "successful proof by k-induction",
+   "seconds_for_file": 1.0
+  }
+ ]
+}

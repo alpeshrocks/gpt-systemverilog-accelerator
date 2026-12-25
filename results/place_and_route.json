@@ -1,0 +1,48 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 13.0
+ },
+ "device": "iCE40 UP5K, sg48",
+ "lanes": 4,
+ "context": 64,
+ "used": {
+  "logic_cells": 4852,
+  "multipliers": 8,
+  "block_rams": 26,
+  "large_rams": 4
+ },
+ "available": {
+  "logic_cells": 5280,
+  "multipliers": 8,
+  "block_rams": 30,
+  "large_rams": 4
+ },
+ "mhz_lowest": 25.34982681274414,
+ "mhz_median": 25.40134048461914,
+ "mhz_highest": 26.057952880859375,
+ "runs": [
+  {
+   "seed": 1,
+   "mhz": 25.34982681274414
+  },
+  {
+   "seed": 2,
+   "mhz": 25.40134048461914
+  },
+  {
+   "seed": 3,
+   "mhz": 25.34982681274414
+  },
+  {
+   "seed": 4,
+   "mhz": 25.461488723754883
+  },
+  {
+   "seed": 5,
+   "mhz": 26.057952880859375
+  }
+ ],
+ "nextpnr": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version )",
+ "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+}

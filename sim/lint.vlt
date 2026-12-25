@@ -1,0 +1,10 @@
+`verilator_config
+// Every other -Wall message is an error. These signals are read in part on purpose:
+// instruction words are decoded by several modules, and shifts drop low or high bits.
+lint_off -rule UNUSEDSIGNAL -file "*/gpt_core.sv" -match "Bits of signal are not used*"
+lint_off -rule UNUSEDSIGNAL -file "*/feeder.sv" -match "Bits of signal are not used: 'next'*"
+lint_off -rule UNUSEDSIGNAL -file "*/rms_unit.sv" -match "Bits of signal are not used: 'wide'*"
+lint_off -rule UNUSEDSIGNAL -file "*/rope_unit.sv" -match "Bits of signal are not used*"
+lint_off -rule UNUSEDSIGNAL -file "*/softmax_unit.sv" -match "Bits of signal are not used*"
+lint_off -rule UNUSEDSIGNAL -file "*/wmem_model.sv" -match "Bits of signal are not used*"
+lint_off -rule UNUSEDPARAM -file "*/mac_lane.sv" -match "Parameter is not used: 'MAX_TERMS'"

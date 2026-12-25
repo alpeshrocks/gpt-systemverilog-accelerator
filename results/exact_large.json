@@ -1,0 +1,29 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 24.5
+ },
+ "parameters": 3443136,
+ "runs": [
+  {
+   "lanes": 64,
+   "sequences": 2,
+   "tokens": 512,
+   "logits_compared": 2097152,
+   "logits_different": 0,
+   "largest_difference": 0,
+   "simulated_cycles": 39631424,
+   "random_power_up_seed": null
+  },
+  {
+   "lanes": 16,
+   "sequences": 2,
+   "tokens": 512,
+   "logits_compared": 2097152,
+   "logits_different": 0,
+   "largest_difference": 0,
+   "simulated_cycles": 130100384,
+   "random_power_up_seed": null
+  }
+ ]
+}

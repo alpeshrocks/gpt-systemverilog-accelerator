@@ -1,0 +1,149 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 7.7
+ },
+ "tokens": 40,
+ "mutants": [
+  {
+   "mutant": "requantiser truncates instead of rounding",
+   "file": "round_saturate.sv",
+   "block_test": true,
+   "block_detail": "1016 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "19672 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19822 of 19840 logits differ"
+  },
+  {
+   "mutant": "saturation ignored",
+   "file": "round_saturate.sv",
+   "block_test": true,
+   "block_detail": "646 vectors wrong",
+   "whole_chip": false,
+   "whole_chip_detail": "",
+   "stress": true,
+   "stress_detail": "19840 of 19840 logits differ"
+  },
+  {
+   "mutant": "8-bit limit off by one",
+   "file": "round_saturate.sv",
+   "block_test": true,
+   "block_detail": "1062 vectors wrong",
+   "whole_chip": false,
+   "whole_chip_detail": "",
+   "stress": true,
+   "stress_detail": "19816 of 19840 logits differ"
+  },
+  {
+   "mutant": "sum not restarted after a tile",
+   "file": "mac_lane.sv",
+   "block_test": true,
+   "block_detail": "1 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "19840 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19840 of 19840 logits differ"
+  },
+  {
+   "mutant": "sine and cosine swapped for keys and queries",
+   "file": "rope_unit.sv",
+   "block_test": true,
+   "block_detail": "1001 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "19343 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19340 of 19840 logits differ"
+  },
+  {
+   "mutant": "rotation one position late",
+   "file": "gpt_core.sv",
+   "block_test": null,
+   "block_detail": "",
+   "whole_chip": true,
+   "whole_chip_detail": "19013 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19344 of 19840 logits differ"
+  },
+  {
+   "mutant": "GELU correction kept past 4",
+   "file": "gelu_unit.sv",
+   "block_test": true,
+   "block_detail": "15140 vectors wrong",
+   "whole_chip": false,
+   "whole_chip_detail": "",
+   "stress": true,
+   "stress_detail": "19820 of 19840 logits differ"
+  },
+  {
+   "mutant": "softmax maximum compared unsigned",
+   "file": "softmax_unit.sv",
+   "block_test": true,
+   "block_detail": "27 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "19838 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19836 of 19840 logits differ"
+  },
+  {
+   "mutant": "softmax weight not rounded",
+   "file": "softmax_unit.sv",
+   "block_test": true,
+   "block_detail": "19 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "18937 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19228 of 19840 logits differ"
+  },
+  {
+   "mutant": "epsilon left out of the norm",
+   "file": "rms_unit.sv",
+   "block_test": true,
+   "block_detail": "20 vectors wrong",
+   "whole_chip": true,
+   "whole_chip_detail": "16744 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19176 of 19840 logits differ"
+  },
+  {
+   "mutant": "residual sum wraps instead of saturating",
+   "file": "gpt_core.sv",
+   "block_test": null,
+   "block_detail": "",
+   "whole_chip": false,
+   "whole_chip_detail": "",
+   "stress": true,
+   "stress_detail": "19840 of 19840 logits differ"
+  },
+  {
+   "mutant": "next key read too early",
+   "file": "gpt_core.sv",
+   "block_test": null,
+   "block_detail": "",
+   "whole_chip": true,
+   "whole_chip_detail": "19340 of 19840 logits differ",
+   "stress": true,
+   "stress_detail": "19340 of 19840 logits differ"
+  },
+  {
+   "mutant": "last partial tile drains one lane short",
+   "file": "gpt_core.sv",
+   "block_test": null,
+   "block_detail": "",
+   "whole_chip": true,
+   "whole_chip_detail": "the chip hangs at position 1",
+   "stress": true,
+   "stress_detail": "the chip hangs at position 1"
+  },
+  {
+   "mutant": "ties go to the higher token",
+   "file": "gpt_core.sv",
+   "block_test": null,
+   "block_detail": "",
+   "whole_chip": false,
+   "whole_chip_detail": "",
+   "stress": true,
+   "stress_detail": "all logits agree, next token differs"
+  }
+ ]
+}

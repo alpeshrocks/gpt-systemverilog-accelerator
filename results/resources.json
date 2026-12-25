@@ -1,0 +1,129 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 9.8
+ },
+ "tiny_model_core": [
+  {
+   "lanes": 4,
+   "context": 64,
+   "kv_depth": 2048,
+   "activation_bits": 12,
+   "luts": 2630,
+   "registers": 1569,
+   "dsp48": 10,
+   "ramb18": 10,
+   "carry4": 197,
+   "seconds": 15,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 8,
+   "context": 64,
+   "kv_depth": 1024,
+   "activation_bits": 12,
+   "luts": 2979,
+   "registers": 1943,
+   "dsp48": 14,
+   "ramb18": 10,
+   "carry4": 230,
+   "seconds": 15,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 16,
+   "context": 64,
+   "kv_depth": 512,
+   "activation_bits": 12,
+   "luts": 3940,
+   "registers": 2693,
+   "dsp48": 22,
+   "ramb18": 10,
+   "carry4": 294,
+   "seconds": 18,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 32,
+   "context": 64,
+   "kv_depth": 256,
+   "activation_bits": 12,
+   "luts": 5621,
+   "registers": 4195,
+   "dsp48": 38,
+   "ramb18": 18,
+   "carry4": 418,
+   "seconds": 24,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 64,
+   "context": 64,
+   "kv_depth": 128,
+   "activation_bits": 12,
+   "luts": 9156,
+   "registers": 8225,
+   "dsp48": 70,
+   "ramb18": 2,
+   "carry4": 674,
+   "seconds": 46,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  }
+ ],
+ "activation_bits": [
+  {
+   "lanes": 16,
+   "context": 64,
+   "kv_depth": 512,
+   "activation_bits": 8,
+   "luts": 3888,
+   "registers": 2660,
+   "dsp48": 22,
+   "ramb18": 10,
+   "carry4": 283,
+   "seconds": 20,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 16,
+   "context": 64,
+   "kv_depth": 512,
+   "activation_bits": 16,
+   "luts": 3865,
+   "registers": 2698,
+   "dsp48": 22,
+   "ramb18": 10,
+   "carry4": 291,
+   "seconds": 18,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  }
+ ],
+ "large_model_core": [
+  {
+   "lanes": 16,
+   "context": 256,
+   "kv_depth": 32768,
+   "activation_bits": 12,
+   "luts": 3838,
+   "registers": 2523,
+   "dsp48": 22,
+   "ramb18": 523,
+   "carry4": 301,
+   "seconds": 22,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  },
+  {
+   "lanes": 64,
+   "context": 256,
+   "kv_depth": 8192,
+   "activation_bits": 12,
+   "luts": 9042,
+   "registers": 7033,
+   "dsp48": 70,
+   "ramb18": 523,
+   "carry4": 686,
+   "seconds": 51,
+   "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)"
+  }
+ ]
+}

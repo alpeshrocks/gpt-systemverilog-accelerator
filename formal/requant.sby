@@ -1,0 +1,15 @@
+[options]
+mode prove
+depth 4
+
+[engines]
+smtbmc yices
+
+[script]
+read -formal -sv gc_pkg.sv round_saturate.sv requant_props.sv
+prep -top requant_props
+
+[files]
+rtl/gc_pkg.sv
+rtl/round_saturate.sv
+formal/requant_props.sv

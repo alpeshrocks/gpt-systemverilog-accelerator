@@ -1,0 +1,40 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 13.1
+ },
+ "tiny": {
+  "tokens_per_second": 11982.402497143325,
+  "all_rounds": [
+   10812.8,
+   12180.4,
+   12335.9,
+   11982.4,
+   11810.5
+  ],
+  "load_average": 13.0703125,
+  "blas": "accelerate",
+  "thread_caps": {
+   "VECLIB_MAXIMUM_THREADS": "4",
+   "OPENBLAS_NUM_THREADS": "4"
+  },
+  "note": "NumPy float32 with a key-value cache; the machine was shared with other jobs"
+ },
+ "large": {
+  "tokens_per_second": 1481.4629110527003,
+  "all_rounds": [
+   1646.5,
+   1448.8,
+   1489.5,
+   1481.5,
+   1373.3
+  ],
+  "load_average": 13.0703125,
+  "blas": "accelerate",
+  "thread_caps": {
+   "VECLIB_MAXIMUM_THREADS": "4",
+   "OPENBLAS_NUM_THREADS": "4"
+  },
+  "note": "NumPy float32 with a key-value cache; the machine was shared with other jobs"
+ }
+}

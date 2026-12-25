@@ -1,0 +1,43 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 9.4
+ },
+ "cells": {
+  "$scopeinfo": 28,
+  "SB_CARRY": 740,
+  "SB_DFF": 673,
+  "SB_DFFE": 850,
+  "SB_DFFESR": 127,
+  "SB_DFFESS": 1,
+  "SB_DFFSR": 80,
+  "SB_DFFSS": 19,
+  "SB_LUT4": 3242,
+  "SB_MAC16": 8,
+  "SB_RAM40_4K": 26,
+  "SB_SPRAM256KA": 4
+ },
+ "runs": [
+  {
+   "what": "netlist of iCE40 cells in Verilator, real weights",
+   "lanes": 4,
+   "tokens": 64,
+   "logits": 31744,
+   "problem": ""
+  },
+  {
+   "what": "netlist of iCE40 cells in Verilator, stress weights",
+   "lanes": 4,
+   "tokens": 64,
+   "logits": 31744,
+   "problem": ""
+  },
+  {
+   "what": "source in Icarus Verilog with unknown bits, real weights",
+   "lanes": 16,
+   "tokens": 64,
+   "logits": 31744,
+   "problem": ""
+  }
+ ]
+}

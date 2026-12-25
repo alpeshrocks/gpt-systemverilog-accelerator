@@ -1,0 +1,29 @@
+$ make demo
+Model   130,368 parameters, 8-bit weights, 12-bit activations
+Chip    16 multiplier lanes, 29 instructions per token
+Building the Verilator model of the chip (seconds; reused next time) ...
+
+Prompt  'The little robot'
+
+Simulated chip   The little robot woke up ben lo the warm bread on the field, and the warm bread on the firalked for the firs. hello.<|endoftext|>The cat sat
+Golden model     The little robot woke up ben lo the warm bread on the field, and the warm bread on the firalked for the firs. hello.<|endoftext|>The cat sat
+
+Logits compared  22,816, different: 0
+Cycles per token 10,308 to 10,926
+
+$ uv run gptchip demo --model large --lanes 64 --prompt "Once upon a time, there was a little girl named" --tokens 60
+Model   3,443,136 parameters, 8-bit weights, 12-bit activations
+Chip    64 multiplier lanes, 125 instructions per token
+Building the Verilator model of the chip (seconds; reused next time) ...
+
+Prompt  'Once upon a time, there was a little girl named'
+
+Simulated chip   Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, scary dog. The dog was scared and didn't know what to do. 
+
+Lily asked the dog, "Why are you sad?" The dog said, "I lost my toy. Can you help
+Golden model     Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, scary dog. The dog was scared and didn't know what to do. 
+
+Lily asked the dog, "Why are you sad?" The dog said, "I lost my toy. Can you help
+
+Logits compared  286,720, different: 0
+Cycles per token 68,000 to 73,110

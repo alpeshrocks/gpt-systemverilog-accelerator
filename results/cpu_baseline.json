@@ -1,0 +1,30 @@
+{
+ "conditions": {
+  "machine": "arm64",
+  "load_average": 2.5
+ },
+ "tiny": {
+  "tokens_per_second": 13622.33406526019,
+  "all_rounds": [
+   11214.5,
+   14062.5,
+   14058.5,
+   13622.3,
+   13615.0
+  ],
+  "load_average": 2.50146484375,
+  "note": "NumPy float32 with a key-value cache; the machine was shared with other jobs"
+ },
+ "large": {
+  "tokens_per_second": 2713.0199706742546,
+  "all_rounds": [
+   2525.4,
+   2832.7,
+   2713.0,
+   2775.0,
+   2712.0
+  ],
+  "load_average": 2.50146484375,
+  "note": "NumPy float32 with a key-value cache; the machine was shared with other jobs"
+ }
+}

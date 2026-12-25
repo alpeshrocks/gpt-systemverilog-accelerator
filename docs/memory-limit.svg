@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" font-family="system-ui, sans-serif" font-size="13" role="img" aria-label="Cycles per token against array width for two weight memories">
+<rect width="740" height="380" fill="#ffffff"/>
+<text x="70.0" y="26.0" fill="#191919" font-size="16" font-weight="600">More multipliers stop helping when the weights cannot keep up</text>
+<text x="70.0" y="46.0" fill="#666666" >Cycles per token, 3.4M model, token 128 of 256, simulated</text>
+<path d="M70 330.0H530" stroke="#e4e4e4"/>
+<text x="60.0" y="334.0" fill="#666666" text-anchor="end">0</text>
+<path d="M70 276.8H530" stroke="#e4e4e4"/>
+<text x="60.0" y="280.8" fill="#666666" text-anchor="end">100,000</text>
+<path d="M70 223.6H530" stroke="#e4e4e4"/>
+<text x="60.0" y="227.6" fill="#666666" text-anchor="end">200,000</text>
+<path d="M70 170.4H530" stroke="#e4e4e4"/>
+<text x="60.0" y="174.4" fill="#666666" text-anchor="end">300,000</text>
+<path d="M70 117.2H530" stroke="#e4e4e4"/>
+<text x="60.0" y="121.2" fill="#666666" text-anchor="end">400,000</text>
+<path d="M70 64.0H530" stroke="#e4e4e4"/>
+<text x="60.0" y="68.0" fill="#666666" text-anchor="end">500,000</text>
+<text x="70.0" y="350.0" fill="#666666" text-anchor="middle">8</text>
+<text x="223.3" y="350.0" fill="#666666" text-anchor="middle">16</text>
+<text x="376.7" y="350.0" fill="#666666" text-anchor="middle">32</text>
+<text x="530.0" y="350.0" fill="#666666" text-anchor="middle">64</text>
+<text x="300.0" y="370.0" fill="#666666" text-anchor="middle">Multiplier lanes</text>
+<path d="M70.0 64.8L223.3 195.0L376.7 199.0L530.0 198.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="64.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="223.3" cy="195.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="376.7" cy="199.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="530.0" cy="198.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="544.0" y="194.9" fill="#191919" font-weight="600">16 bytes per cycle</text>
+<text x="544.0" y="211.9" fill="#666666" font-size="12">however wide the array</text>
+<text x="544.0" y="227.9" fill="#666666" font-size="12">246,412 at 64 lanes</text>
+<path d="M70.0 64.8L223.3 195.0L376.7 259.1L530.0 288.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="64.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="223.3" cy="195.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="376.7" cy="259.1" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="530.0" cy="288.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="544.0" y="284.9" fill="#191919" font-weight="600">1 byte per lane</text>
+<text x="544.0" y="301.9" fill="#666666" font-size="12">memory grows with the array</text>
+<text x="544.0" y="317.9" fill="#666666" font-size="12">77,214 at 64 lanes</text>
+</svg>
