@@ -1,6 +1,6 @@
-# gpt-on-a-chip
+# gpt-systemverilog-accelerator
 
-A processor design, written in SystemVerilog, that runs the small GPT I trained from scratch in [gpt-from-scratch-toolcalling](https://github.com/alpeshrocks/gpt-from-scratch-toolcalling), checked bit for bit against an integer model in Python.
+A processor design, written in SystemVerilog, that runs the small GPT I trained from scratch in [pytorch-gpt-tool-calling](https://github.com/alpeshrocks/pytorch-gpt-tool-calling), checked bit for bit against an integer model in Python.
 
 ```text
 Prompt           Once upon a time, there was a little girl named
@@ -185,7 +185,7 @@ Real weights missed ignored saturation, an 8-bit limit off by one, a GELU error 
 
 ## Credits
 
-- The model, tokenizer and tiny corpus come from my own [gpt-from-scratch-toolcalling](https://github.com/alpeshrocks/gpt-from-scratch-toolcalling) (MIT). `src/gptchip/tokenizer.py` is copied from it.
+- The model, tokenizer and tiny corpus come from my own [pytorch-gpt-tool-calling](https://github.com/alpeshrocks/pytorch-gpt-tool-calling) (MIT). `src/gptchip/tokenizer.py` is copied from it.
 - [llama2.c-260k-rtl-fpga](https://github.com/wupd1122/llama2.c-260k-rtl-fpga) runs a 260K model in Verilog on a real VU9P board, which this project does not do. Its README reports 235,704 LUTs and 188 DSPs. My size estimates are far lower, but my core leaves the weights outside and has no board interface, so the numbers do not compare directly.
 - [tiny-npu](https://github.com/Leonui/tiny-npu) runs GPT-2 and LLaMA-family weights on a 16 x 16 systolic array in Verilator, and also checks logits bit for bit.
 - [openTPU](https://github.com/FeSens/openTPU) (Apache-2.0) is far more complete, with a compiler, larger models and measured speed on real cards. This project uses its rule that the simulator is the specification and the hardware must match it exactly.
