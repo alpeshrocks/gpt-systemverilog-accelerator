@@ -23,7 +23,9 @@ jobs:
           enable-cache: true
       # Verilator, Icarus Verilog, Yosys and SymbiYosys in one archive. Without it the
       # hardware tests skip and only the Python side is checked.
-      - uses: YosysHQ/setup-oss-cad-suite@v3
+      - uses: YosysHQ/setup-oss-cad-suite@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
       - run: uv sync --frozen
       - run: uv run --no-sync ruff check .
       - run: uv run --no-sync ruff format --check .
